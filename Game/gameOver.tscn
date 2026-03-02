@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://duef5ip1364r6"]
+
+[node name="GameOver" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -185.0
+offset_top = 15.0
+offset_right = -185.0
+offset_bottom = 15.0
+grow_horizontal = 2
+
+[node name="Button" type="Button" parent="."]
+process_mode = 3
+layout_mode = 0
+offset_left = -114.0
+offset_top = 5.0
+offset_right = 80.0
+offset_bottom = 62.0
+text = "Resetuj grę"
+
+[node name="Label" type="Label" parent="."]
+process_mode = 2
+clip_contents = true
+layout_mode = 0
+offset_left = 389.0
+offset_top = 20.0
+offset_right = 538.0
+offset_bottom = 55.0
+text = "	Ilość śmierci: "
+
+[node name="Label2" type="Label" parent="."]
+layout_mode = 0
+offset_left = 111.0
+offset_top = 23.0
+offset_right = 296.0
+offset_bottom = 46.0
+text = "Ilość zebranych ptaków: 0/10"

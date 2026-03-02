@@ -1,0 +1,143 @@
+[gd_scene load_steps=12 format=3 uid="uid://bt82jsufomjoa"]
+
+[ext_resource type="PackedScene" uid="uid://mow6bse1q7go" path="res://player.tscn" id="1_jwv3a"]
+[ext_resource type="PackedScene" uid="uid://7p5vbmpdgxje" path="res://Resources/mapa_labirytntu.tscn" id="1_v38iq"]
+[ext_resource type="Script" uid="uid://c1u1oss7lbl8i" path="res://Scripcs/gameplay/characters/EnemyA.cs" id="3_v38iq"]
+[ext_resource type="PackedScene" uid="uid://duef5ip1364r6" path="res://gameOver.tscn" id="5_crycw"]
+[ext_resource type="PackedScene" uid="uid://d0m4pwtnolcsa" path="res://scenes/charakters/enemyA.tscn" id="5_v8kj3"]
+[ext_resource type="Script" uid="uid://do7dcap6jxr8g" path="res://Scripcs/gameplay/GameOver.cs" id="6_crycw"]
+[ext_resource type="PackedScene" uid="uid://b5okbbfnqoo6p" path="res://scenes/object/Item.tscn" id="8_xy4tn"]
+
+[sub_resource type="Curve2D" id="Curve2D_crycw"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -1096, 1411, 0, 0, 0, 0, -1040, 4915, 0, 0, 0, 0, -1096, 4915, 0, 0, 0, 0, -1072, 1411, 0, 0, 0, 0, -1096, 1403)
+}
+point_count = 5
+
+[sub_resource type="Curve2D" id="Curve2D_i2041"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 7216, -253, 0, 0, 0, 0, 7208, 595, 0, 0, 0, 0, 4504, 739, 0, 0, 0, 0, 4536, 99, 0, 0, 0, 0, 4784, 35, 0, 0, 0, 0, 5456, -37, 0, 0, 0, 0, 5976, -5, 0, 0, 0, 0, 6328, -69, 0, 0, 0, 0, 6288, -501, 0, 0, 0, 0, 5560, -589, 0, 0, 0, 0, 5024, -565, 0, 0, 0, 0, 4600, -541, 0, 0, 0, 0, 3936, -541, 0, 0, 0, 0, 3272, -477, 0, 0, 0, 0, 2976, -445, 0, 0, 0, 0, 3020.5796, -319.70297, 0, 0, 0, 0, 3475.628, -351.97583, 0, 0, 0, 0, 3899.2935, -448.79437, 0, 0, 0, 0, 4173.8916, -481.06726, 0, 0, 0, 0, 4715.242, -513.3401, 0, 0, 0, 0, 5193.8276, -553.68115, 0, 0, 0, 0, 5845.0176, -537.54474, 0, 0, 0, 0, 6268.683, -489.13544, 0, 0, 0, 0, 6307.9116, -101.861206, 0, 0, 0, 0, 5962.702, -29.247284, 0, 0, 0, 0, 4597.557, 27.23021, 0, 0, 0, 0, 4519.1006, 704.96014, 0, 0, 0, 0, 4974.149, 696.89197, 0, 0, 0, 0, 5688.104, 696.89197, 0, 0, 0, 0, 6009.7764, 640.4144, 0, 0, 0, 0, 6582.51, 592.0052, 0, 0, 0, 0, 6943.41, 600.07336, 0, 0, 0, 0, 7147.397, 559.7323, 0, 0, 0, 0, 7170.934, -93.79299, 0, 0, 0, 0, 7163.0884, -271.2937, 0, 0, 0, 0, 7202.317, -271.2937, 0, 0, 0, 0, 7202.317, -271.2937)
+}
+point_count = 37
+
+[sub_resource type="Curve2D" id="Curve2D_xy4tn"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 2768, 2779, 0, 0, 0, 0, 5136, 2755, 0, 0, 0, 0, 5064, 3467, 0, 0, 0, 0, 2960, 3555, 0, 0, 0, 0, 3040, 4835, 0, 0, 0, 0, 7976, 4731, 0, 0, 0, 0, 7922.716, 4662.0044, 0, 0, 0, 0, 7651.1714, 4686.144, 0, 0, 0, 0, 6205.595, 4758.564, 0, 0, 0, 0, 5726.3984, 4814.89, 0, 0, 0, 0, 3282.4963, 4806.8433, 0, 0, 0, 0, 3042.898, 4814.89, 0, 0, 0, 0, 2994.9783, 3559.6191, 0, 0, 0, 0, 3625.9204, 3487.1997, 0, 0, 0, 0, 4640.2197, 3527.4326, 0, 0, 0, 0, 5015.5903, 3479.153, 0, 0, 0, 0, 5063.5103, 3253.848, 0, 0, 0, 0, 5087.4697, 2779.098, 0, 0, 0, 0, 4768.0054, 2738.865, 0, 0, 0, 0, 4456.528, 2746.9116, 0, 0, 0, 0, 3937.398, 2771.0513, 0, 0, 0, 0, 3498.1348, 2779.098, 0, 0, 0, 0, 2795.313, 2779.098)
+}
+point_count = 23
+
+[sub_resource type="Curve2D" id="Curve2D_v38iq"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -200, -501, 0, 0, 0, 0, -200, 731, 0, 0, 0, 0, 1168, 723, 0, 0, 0, 0, 1160, -501, 0, 0, 0, 0, -184, -517, 0, 0, 0, 0, -200, -517)
+}
+point_count = 6
+
+[node name="Level1" type="Node2D"]
+position = Vector2(304, 197)
+
+[node name="Mapa" parent="." instance=ExtResource("1_v38iq")]
+position = Vector2(-24, -29)
+
+[node name="Player" parent="." instance=ExtResource("1_jwv3a")]
+position = Vector2(-840, -541)
+
+[node name="Path2D2" type="Path2D" parent="."]
+scale = Vector2(1, 1.0015106)
+curve = SubResource("Curve2D_crycw")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Path2D2"]
+position = Vector2(-1096, 1411)
+rotation = 1.554816
+script = ExtResource("3_v38iq")
+
+[node name="Node2D" parent="Path2D2/PathFollow2D" instance=ExtResource("5_v8kj3")]
+position = Vector2(-1.2331543, -56.026848)
+scale = Vector2(0.9770761, 0.43318093)
+collision_layer = 2
+collision_mask = 9
+
+[node name="Path2D3" type="Path2D" parent="."]
+scale = Vector2(1.0196718, 0.9915453)
+curve = SubResource("Curve2D_i2041")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Path2D3"]
+position = Vector2(7216, -253)
+rotation = 1.58023
+script = ExtResource("3_v38iq")
+
+[node name="Node2D" parent="Path2D3/PathFollow2D" instance=ExtResource("5_v8kj3")]
+position = Vector2(44.375427, 463.60193)
+rotation = -1.5104796
+scale = Vector2(0.93168086, 0.6161213)
+collision_layer = 2
+collision_mask = 9
+
+[node name="Path2D4" type="Path2D" parent="."]
+scale = Vector2(1.0016767, 0.9942075)
+curve = SubResource("Curve2D_xy4tn")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Path2D4"]
+position = Vector2(2768, 2779)
+rotation = -0.010134788
+script = ExtResource("3_v38iq")
+
+[node name="Node2D" parent="Path2D4/PathFollow2D" instance=ExtResource("5_v8kj3")]
+scale = Vector2(0.95496833, 0.69649357)
+collision_layer = 2
+collision_mask = 9
+
+[node name="Path2D" type="Path2D" parent="."]
+curve = SubResource("Curve2D_v38iq")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Path2D"]
+position = Vector2(-200, -501)
+rotation = 1.5707964
+script = ExtResource("3_v38iq")
+
+[node name="Node2D" parent="Path2D/PathFollow2D" instance=ExtResource("5_v8kj3")]
+scale = Vector2(0.5197143, 0.4453538)
+collision_layer = 2
+collision_mask = 9
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+process_mode = 3
+
+[node name="GameOver" parent="CanvasLayer" instance=ExtResource("5_crycw")]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+script = ExtResource("6_crycw")
+
+[node name="Item2" parent="." instance=ExtResource("8_xy4tn")]
+position = Vector2(-688, 4851)
+scale = Vector2(7.4461703, 7.5614033)
+
+[node name="Item" parent="." instance=ExtResource("8_xy4tn")]
+position = Vector2(704, -125)
+scale = Vector2(4, 3.5051851)
+
+[node name="Item3" parent="." instance=ExtResource("8_xy4tn")]
+position = Vector2(6624, 2763)
+scale = Vector2(16, 12.286323)
+
+[node name="Item4" parent="." instance=ExtResource("8_xy4tn")]
+position = Vector2(3288, 1371)
+
+[node name="Item5" parent="." instance=ExtResource("8_xy4tn")]
+position = Vector2(8080, -533)
+
+[node name="Item6" parent="." instance=ExtResource("8_xy4tn")]
+position = Vector2(800, 3907)
+
+[node name="Item7" parent="." instance=ExtResource("8_xy4tn")]
+position = Vector2(6856, 99)
+
+[node name="Item8" parent="." instance=ExtResource("8_xy4tn")]
+position = Vector2(920, 1395)
+
+[node name="Item9" parent="." instance=ExtResource("8_xy4tn")]
+position = Vector2(3560, 4211)
+
+[node name="Item10" parent="." instance=ExtResource("8_xy4tn")]
+position = Vector2(-1168, -5)

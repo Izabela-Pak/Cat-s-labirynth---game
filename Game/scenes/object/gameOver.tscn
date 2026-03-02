@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cbmbu6i5ohaod"]
+
+[node name="GameOver" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 217.0
+offset_top = 11.0
+offset_right = 411.0
+offset_bottom = 68.0
+text = "Try again?"
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 437.0
+offset_top = 25.0
+offset_right = 586.0
+offset_bottom = 60.0
+text = "	Ilość śmierci: "

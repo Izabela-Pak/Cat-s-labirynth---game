@@ -1,0 +1,80 @@
+[gd_scene load_steps=12 format=3 uid="uid://bswuoklne8lsg"]
+
+[ext_resource type="Texture2D" uid="uid://mvlscqwjh26m" path="res://assets/end6.png" id="1_46knj"]
+[ext_resource type="Texture2D" uid="uid://bbesl7jx1aqmt" path="res://assets/end7.png" id="2_5idtn"]
+[ext_resource type="Texture2D" uid="uid://c3o2ymrh668j4" path="res://assets/end2.png" id="3_sarkt"]
+[ext_resource type="Texture2D" uid="uid://owsxf4qasp85" path="res://assets/end3.png" id="4_rr8eq"]
+[ext_resource type="Texture2D" uid="uid://e0ju1xckkhuw" path="res://assets/end9.png" id="5_te8fo"]
+[ext_resource type="Texture2D" uid="uid://du7f7dqvn8yh3" path="res://assets/end1.png" id="6_wd47g"]
+[ext_resource type="Texture2D" uid="uid://dg5srd3v7i3ia" path="res://assets/end5.png" id="7_oilcs"]
+[ext_resource type="Texture2D" uid="uid://csisl47vnmkmr" path="res://assets/shooting-enemy.png" id="8_4uxlu"]
+[ext_resource type="Texture2D" uid="uid://b42snsjcq6tdt" path="res://assets/end8.png" id="9_3yafc"]
+[ext_resource type="Texture2D" uid="uid://ch837fp8conkx" path="res://assets/end4.png" id="10_by6gs"]
+[ext_resource type="Texture2D" uid="uid://caotcgdkuiw35" path="res://assets/end10.png" id="11_ocew4"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Label" type="Label" parent="."]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 1152.0
+offset_bottom = 640.0
+theme_override_font_sizes/font_size = 88
+text = "Gratulacje!!!
+Wygrałeś!!!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+position = Vector2(832, 416)
+scale = Vector2(0.79561204, 0.8333333)
+texture = ExtResource("1_46knj")
+
+[node name="Sprite2D3" type="Sprite2D" parent="."]
+position = Vector2(960, 184)
+rotation = -0.21314976
+texture = ExtResource("2_5idtn")
+
+[node name="Sprite2D4" type="Sprite2D" parent="."]
+position = Vector2(184, 96.000015)
+rotation = 0.87067616
+scale = Vector2(0.79844177, 0.83643556)
+texture = ExtResource("3_sarkt")
+
+[node name="Sprite2D5" type="Sprite2D" parent="."]
+position = Vector2(607.99994, 136)
+scale = Vector2(0.8325635, 0.77729636)
+texture = ExtResource("4_rr8eq")
+
+[node name="Sprite2D6" type="Sprite2D" parent="."]
+position = Vector2(301.87506, 470.125)
+scale = Vector2(0.6379906, 0.6035528)
+texture = ExtResource("5_te8fo")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(96, 496)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("6_wd47g")
+
+[node name="Sprite2D7" type="Sprite2D" parent="."]
+position = Vector2(384, 160)
+texture = ExtResource("7_oilcs")
+
+[node name="Sprite2D8" type="Sprite2D" parent="."]
+position = Vector2(592, 552)
+texture = ExtResource("8_4uxlu")
+
+[node name="Sprite2D9" type="Sprite2D" parent="."]
+position = Vector2(1160, 552)
+texture = ExtResource("9_3yafc")
+
+[node name="Sprite2D10" type="Sprite2D" parent="."]
+position = Vector2(335.99994, 504)
+scale = Vector2(0.7079723, 0.66628176)
+texture = ExtResource("10_by6gs")
+
+[node name="Sprite2D11" type="Sprite2D" parent="."]
+position = Vector2(1152.0001, 88)
+rotation = -1.6196505
+scale = Vector2(0.69321454, 0.6669168)
+texture = ExtResource("11_ocew4")

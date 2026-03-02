@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://kdwpm7xg3wam"]
+
+[ext_resource type="PackedScene" uid="uid://b5wxolt0rgp8b" path="res://player.tscn" id="1_jwv3a"]
+[ext_resource type="PackedScene" uid="uid://7p5vbmpdgxje" path="res://Resources/mapa_labirytntu.tscn" id="1_v38iq"]
+[ext_resource type="PackedScene" uid="uid://d0m4pwtnolcsa" path="res://enemyA.tscn" id="2_dopym"]
+
+[node name="Node2D" type="Node2D"]
+position = Vector2(304, 197)
+
+[node name="Node2D" parent="." instance=ExtResource("1_v38iq")]
+
+[node name="Player" parent="." instance=ExtResource("1_jwv3a")]
+position = Vector2(-840, -541)
+
+[node name="Node2D2" parent="." instance=ExtResource("2_dopym")]
+position = Vector2(1104, -389)
